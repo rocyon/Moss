@@ -6,7 +6,7 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     den.url = "github:denful/den";
     moss = {
-      url = "github:rocyon/moss";
+      url = "https://github.com/rocyon/moss/archive/refs/heads/main.tar.gz";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.den.follows = "den";
     };

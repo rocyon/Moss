@@ -25,7 +25,10 @@ and to encourage looking at the source itself.
 {
   inputs = {
     moss = {
-      url = "github:rocyon/moss";
+      # This repo is sha256, not sha1. https://github.com/NixOS/nix/pull/16997
+      url = "https://github.com/rocyon/moss/archive/refs/heads/main.tar.gz";
+      # url = "github:rocyon/moss"; # can't be used until sha256 support lands
+
       inputs.nixpkgs.follows = "nixpkgs"; # Moss only needs lib from nixpkgs
       inputs.den.follows = "den"; # add if you import/use den
     };

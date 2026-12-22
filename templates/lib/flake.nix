@@ -2,9 +2,10 @@
   description = "Standalone flake using moss.lib";
 
   inputs = {
+
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     moss = {
-      url = "github:rocyon/moss";
+      url = "https://github.com/rocyon/moss/archive/refs/heads/main.tar.gz";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
